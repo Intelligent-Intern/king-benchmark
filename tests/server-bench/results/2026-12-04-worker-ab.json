@@ -1,0 +1,4040 @@
+{
+  "sha256": {
+    "baseline": "c3730e4eda2b5f41967e5cf71ea03f865e56e621f5b93aa2813bab8772da4c6b",
+    "candidate": "c3eb200734c9fb2c50e0426f3ffeacea04f471575634ceb4428fc12efeddd3fa"
+  },
+  "rows": [
+    {
+      "round": 1,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8316156482324004,
+      "rps": 57718.971621113706,
+      "app_cpu_s": 0.8200000000000001,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.823583165,
+          "P99ms": 0.908525,
+          "Rate": 14570.477530341457,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.823175009,
+          "P99ms": 0.896272,
+          "Rate": 14577.702030310302,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.82383692,
+          "P99ms": 0.901574,
+          "Rate": 14565.989589298815,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.818951575,
+          "P99ms": 0.888353,
+          "Rate": 14652.881032678884,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.7698129150085151,
+      "rps": 62352.812045857994,
+      "app_cpu_s": 0.77,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.752948725,
+          "P99ms": 0.819202,
+          "Rate": 15937.340221938752,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.76218259,
+          "P99ms": 0.846797,
+          "Rate": 15744.258865844731,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.76300845,
+          "P99ms": 0.804598,
+          "Rate": 15727.217699882616,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.755093063,
+          "P99ms": 0.805376,
+          "Rate": 15892.080841431329,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7138239927589893,
+      "rps": 22414.48895288412,
+      "app_cpu_s": 0.69,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.700759438,
+          "P99ms": 4.348378,
+          "Rate": 5708.092939020823,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.694251846,
+          "P99ms": 4.352529,
+          "Rate": 5761.597931710793,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.705348597,
+          "P99ms": 4.942653,
+          "Rate": 5670.954783227562,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.697708462,
+          "P99ms": 4.529853,
+          "Rate": 5733.053585925979,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.7071206187829375,
+      "rps": 22626.974203550224,
+      "app_cpu_s": 0.69,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.691512181,
+          "P99ms": 3.367562,
+          "Rate": 5784.424497361096,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.697239393,
+          "P99ms": 3.548699,
+          "Rate": 5736.910507579424,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.697322027,
+          "P99ms": 3.179413,
+          "Rate": 5736.230672661657,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.698859665,
+          "P99ms": 3.671268,
+          "Rate": 5723.6097607664915,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.138310661073774,
+      "rps": 21083.875272995054,
+      "app_cpu_s": 0.9199999999999999,
+      "db_cpu_s": 2.82,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.110301408,
+          "P99ms": 4.42229,
+          "Rate": 5403.938026889362,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.11411567,
+          "P99ms": 4.594029,
+          "Rate": 5385.4372230488425,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.116251029,
+          "P99ms": 4.349877,
+          "Rate": 5375.135022607894,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.12513463,
+          "P99ms": 4.770059,
+          "Rate": 5332.6951637778675,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.2379889748990536,
+      "rps": 19386.279269536288,
+      "app_cpu_s": 0.8699999999999999,
+      "db_cpu_s": 2.8699999999999997,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.212440875,
+          "P99ms": 4.919662,
+          "Rate": 4948.694920896658,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.2224310680000001,
+          "P99ms": 4.824735,
+          "Rate": 4908.25221729394,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.221033067,
+          "P99ms": 4.88779,
+          "Rate": 4913.871837018808,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.218578537,
+          "P99ms": 4.915998,
+          "Rate": 4923.769636359515,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.7074249889701605,
+      "rps": 22617.238929164952,
+      "app_cpu_s": 0.6900000000000004,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.699436004,
+          "P99ms": 4.026318,
+          "Rate": 5718.893475778236,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.692053783,
+          "P99ms": 3.74248,
+          "Rate": 5779.897600819849,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.696671237,
+          "P99ms": 3.85455,
+          "Rate": 5741.589127785392,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.697463622,
+          "P99ms": 3.622707,
+          "Rate": 5735.066136538946,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7002233183011413,
+      "rps": 22849.853156588204,
+      "app_cpu_s": 0.6600000000000001,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.680682435,
+          "P99ms": 3.289953,
+          "Rate": 5876.455442838039,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.691435407,
+          "P99ms": 4.186357,
+          "Rate": 5785.066774863614,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.683775974,
+          "P99ms": 3.714859,
+          "Rate": 5849.869185371524,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.675240314,
+          "P99ms": 3.274232,
+          "Rate": 5923.8169242365475,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.2400837810710073,
+      "rps": 19353.531080998597,
+      "app_cpu_s": 1.0,
+      "db_cpu_s": 2.9300000000000006,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.214297053,
+          "P99ms": 4.895949,
+          "Rate": 4941.130331475819,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.216946975,
+          "P99ms": 4.968576,
+          "Rate": 4930.370939128223,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.21969483,
+          "P99ms": 4.999018,
+          "Rate": 4919.263288178405,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.230372148,
+          "P99ms": 4.985748,
+          "Rate": 4876.57332763355,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.2294808528386056,
+      "rps": 19520.434128428424,
+      "app_cpu_s": 0.9300000000000002,
+      "db_cpu_s": 2.92,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.215671439,
+          "P99ms": 3.824975,
+          "Rate": 4935.54410140255,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.217921611,
+          "P99ms": 4.142287,
+          "Rate": 4926.425433138981,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.214356368,
+          "P99ms": 3.939008,
+          "Rate": 4940.88898292828,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.217809264,
+          "P99ms": 4.368196,
+          "Rate": 4926.879912452366,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.7751353345811367,
+      "rps": 61924.67025895287,
+      "app_cpu_s": 0.7599999999999998,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.759713749,
+          "P99ms": 0.767052,
+          "Rate": 15795.42296792104,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.761453692,
+          "P99ms": 0.764455,
+          "Rate": 15759.329984311114,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.758547099,
+          "P99ms": 0.776158,
+          "Rate": 15819.716423435957,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.76141976,
+          "P99ms": 0.773965,
+          "Rate": 15760.03228495147,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8189933290705085,
+      "rps": 58608.53598707102,
+      "app_cpu_s": 0.8099999999999996,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.813028916,
+          "P99ms": 1.030177,
+          "Rate": 14759.622645450901,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.809383757,
+          "P99ms": 0.940437,
+          "Rate": 14826.094415927351,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.803291491,
+          "P99ms": 0.90118,
+          "Rate": 14938.537423148182,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.799520883,
+          "P99ms": 0.906212,
+          "Rate": 15008.988827124856,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.1663057138212025,
+      "rps": 20577.79509745183,
+      "app_cpu_s": 0.9000000000000004,
+      "db_cpu_s": 2.6799999999999997,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.146113094,
+          "P99ms": 4.7961,
+          "Rate": 5235.085465309238,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.135414295,
+          "P99ms": 4.744453,
+          "Rate": 5284.414707848998,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.14321208,
+          "P99ms": 4.872732,
+          "Rate": 5248.370013724837,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.145685991,
+          "P99ms": 4.841366,
+          "Rate": 5237.037065245918,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1614809562452137,
+      "rps": 20663.27465031039,
+      "app_cpu_s": 0.8799999999999999,
+      "db_cpu_s": 2.7700000000000014,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.147179825,
+          "P99ms": 4.958568,
+          "Rate": 5230.2175031713095,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.149473256,
+          "P99ms": 5.133438,
+          "Rate": 5219.782164292476,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.148500986,
+          "P99ms": 5.115207,
+          "Rate": 5224.201000381205,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.146006874,
+          "P99ms": 5.030806,
+          "Rate": 5235.57068995382,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8015613821335137,
+      "rps": 59883.12444923249,
+      "app_cpu_s": 0.7800000000000002,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.793589531,
+          "P99ms": 0.790047,
+          "Rate": 15121.167217111386,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.788014253,
+          "P99ms": 0.78054,
+          "Rate": 15228.150955792418,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.791773423,
+          "P99ms": 0.778762,
+          "Rate": 15155.850968743618,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.792591908,
+          "P99ms": 0.799798,
+          "Rate": 15140.199993058723,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.7798515008762479,
+      "rps": 61550.17967660097,
+      "app_cpu_s": 0.7599999999999998,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.771973375,
+          "P99ms": 0.778317,
+          "Rate": 15544.577557483768,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.771557547,
+          "P99ms": 0.767974,
+          "Rate": 15552.955248327056,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.771479645,
+          "P99ms": 0.789838,
+          "Rate": 15554.525745134857,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.771714088,
+          "P99ms": 0.778,
+          "Rate": 15549.800355594909,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.727079869247973,
+      "rps": 22005.835502706166,
+      "app_cpu_s": 0.7399999999999993,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.714607833,
+          "P99ms": 1.826563,
+          "Rate": 5597.475727641514,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.716860028,
+          "P99ms": 1.890355,
+          "Rate": 5579.889858219295,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.714830406,
+          "P99ms": 1.802451,
+          "Rate": 5595.732870937782,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.716994911,
+          "P99ms": 1.879987,
+          "Rate": 5578.840154417777,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.6464766417630017,
+      "rps": 24749.540766649385,
+      "app_cpu_s": 0.6499999999999995,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.635744713,
+          "P99ms": 1.737753,
+          "Rate": 6291.833684506,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.633223937,
+          "P99ms": 1.734147,
+          "Rate": 6316.880595118753,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.630753868,
+          "P99ms": 1.685853,
+          "Rate": 6341.617868604177,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.638556249,
+          "P99ms": 1.916895,
+          "Rate": 6264.131008449343,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.7999799568206072,
+      "rps": 60001.5032761175,
+      "app_cpu_s": 0.7699999999999996,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.782448661,
+          "P99ms": 0.810758,
+          "Rate": 15336.469468378322,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.789935158,
+          "P99ms": 0.850797,
+          "Rate": 15191.120281799129,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.789609918,
+          "P99ms": 0.836964,
+          "Rate": 15197.37749798629,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.783814125,
+          "P99ms": 0.839294,
+          "Rate": 15309.752168602472,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8427624618634582,
+      "rps": 56955.5505520093,
+      "app_cpu_s": 0.8399999999999999,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.831635753,
+          "P99ms": 0.92878,
+          "Rate": 14429.394066707471,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.835087951,
+          "P99ms": 0.92003,
+          "Rate": 14369.7439121595,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.832021311,
+          "P99ms": 0.9191,
+          "Rate": 14422.707497212172,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.829582145,
+          "P99ms": 0.899333,
+          "Rate": 14465.113638625864,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.7163320230320096,
+      "rps": 22336.01107525111,
+      "app_cpu_s": 0.7200000000000006,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.708236612,
+          "P99ms": 2.970999,
+          "Rate": 5647.830022094367,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.708731007,
+          "P99ms": 2.929655,
+          "Rate": 5643.890221385502,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.691078099,
+          "P99ms": 2.219111,
+          "Rate": 5788.057827021372,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.706959153,
+          "P99ms": 3.110424,
+          "Rate": 5658.035521608134,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7286837911233306,
+      "rps": 21957.397975512235,
+      "app_cpu_s": 0.7000000000000011,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.718232182,
+          "P99ms": 2.300431,
+          "Rate": 5569.22970070979,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.715030472,
+          "P99ms": 2.226835,
+          "Rate": 5594.167181171546,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.713664064,
+          "P99ms": 2.129123,
+          "Rate": 5604.8779835998575,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.716212151,
+          "P99ms": 2.780673,
+          "Rate": 5584.937360271063,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1439294060692191,
+      "rps": 20980.315631948848,
+      "app_cpu_s": 0.9000000000000004,
+      "db_cpu_s": 2.879999999999999,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.132338222,
+          "P99ms": 3.016266,
+          "Rate": 5298.7701761073295,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.132187297,
+          "P99ms": 2.880411,
+          "Rate": 5299.476522920218,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.132700885,
+          "P99ms": 2.739782,
+          "Rate": 5297.073640054585,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.131566427,
+          "P99ms": 2.930518,
+          "Rate": 5302.384249687535,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.2192067909054458,
+      "rps": 19684.929725642654,
+      "app_cpu_s": 0.9599999999999991,
+      "db_cpu_s": 2.960000000000001,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.203097232,
+          "P99ms": 5.068773,
+          "Rate": 4987.128089411148,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.2070154770000001,
+          "P99ms": 5.006327,
+          "Rate": 4970.938744640471,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.206628381,
+          "P99ms": 4.910737,
+          "Rate": 4972.533461402148,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.207704611,
+          "P99ms": 5.177242,
+          "Rate": 4968.102253937655,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7745301160030067,
+      "rps": 20657.68608529857,
+      "app_cpu_s": 0.7699999999999996,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.763119457,
+          "P99ms": 2.732033,
+          "Rate": 5241.643314566936,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.759887433,
+          "P99ms": 2.705069,
+          "Rate": 5263.93756007806,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.764071739,
+          "P99ms": 2.764897,
+          "Rate": 5235.110521474215,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.762447744,
+          "P99ms": 2.775201,
+          "Rate": 5246.2611785234685,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.7268975838087499,
+      "rps": 22011.353946403644,
+      "app_cpu_s": 0.7099999999999991,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.71384989,
+          "P99ms": 2.571268,
+          "Rate": 5603.418948485094,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.715879542,
+          "P99ms": 2.499979,
+          "Rate": 5587.532210831078,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.706299131,
+          "P99ms": 2.4151,
+          "Rate": 5663.322839342415,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.717366199,
+          "P99ms": 2.509034,
+          "Rate": 5575.952708081246,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.1910604662261903,
+      "rps": 20150.110494425764,
+      "app_cpu_s": 0.9500000000000011,
+      "db_cpu_s": 2.7799999999999976,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.177294907,
+          "P99ms": 4.864354,
+          "Rate": 5096.429080194772,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.177348775,
+          "P99ms": 4.866061,
+          "Rate": 5096.195899978747,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.177822886,
+          "P99ms": 4.912728,
+          "Rate": 5094.144519789879,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.180653945,
+          "P99ms": 4.941833,
+          "Rate": 5081.929404809637,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1346503524109721,
+      "rps": 21151.890491201437,
+      "app_cpu_s": 0.870000000000001,
+      "db_cpu_s": 2.7200000000000024,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.124236992,
+          "P99ms": 4.290871,
+          "Rate": 5336.953011416298,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.120062774,
+          "P99ms": 4.289052,
+          "Rate": 5356.842615680039,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.123321477,
+          "P99ms": 4.322997,
+          "Rate": 5341.302666111137,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.12156205,
+          "P99ms": 4.271959,
+          "Rate": 5349.681722914929,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8280872828327119,
+      "rps": 57964.90417749458,
+      "app_cpu_s": 0.7999999999999989,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.815619994,
+          "P99ms": 0.859831,
+          "Rate": 14712.733979397764,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.819195683,
+          "P99ms": 0.837317,
+          "Rate": 14648.514694382246,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.819186909,
+          "P99ms": 0.847873,
+          "Rate": 14648.671589062222,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.81691731,
+          "P99ms": 0.847701,
+          "Rate": 14689.369233711059,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.7939032739959657,
+      "rps": 60460.76590464333,
+      "app_cpu_s": 0.8200000000000003,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.781757401,
+          "P99ms": 0.833726,
+          "Rate": 15350.030565300654,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.78544892,
+          "P99ms": 0.827416,
+          "Rate": 15277.887198571741,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.779588642,
+          "P99ms": 0.809607,
+          "Rate": 15392.733235844142,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.78160723,
+          "P99ms": 0.824022,
+          "Rate": 15352.979782441367,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1148619567975402,
+      "rps": 21527.328880196437,
+      "app_cpu_s": 0.9100000000000001,
+      "db_cpu_s": 2.7799999999999976,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.095309437,
+          "P99ms": 2.78026,
+          "Rate": 5477.904049136755,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.10432904,
+          "P99ms": 3.821796,
+          "Rate": 5433.163289810797,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.104674806,
+          "P99ms": 3.640006,
+          "Rate": 5431.462695999967,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.099573708,
+          "P99ms": 3.574817,
+          "Rate": 5456.66011868665,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.1640624427236617,
+      "rps": 20617.450678887155,
+      "app_cpu_s": 0.9400000000000013,
+      "db_cpu_s": 2.890000000000004,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.154872861,
+          "P99ms": 2.836286,
+          "Rate": 5195.377086621139,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.155606666,
+          "P99ms": 2.89612,
+          "Rate": 5192.078045697255,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.154429601,
+          "P99ms": 2.749629,
+          "Rate": 5197.371927056122,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.153466407,
+          "P99ms": 2.644779,
+          "Rate": 5201.711955881867,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.8206930919550359,
+      "rps": 58487.1500327309,
+      "app_cpu_s": 0.7899999999999991,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.810489649,
+          "P99ms": 0.851325,
+          "Rate": 14805.86459655082,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.813222108,
+          "P99ms": 0.855499,
+          "Rate": 14756.116295844726,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.80945925,
+          "P99ms": 0.842136,
+          "Rate": 14824.711682521387,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.810738424,
+          "P99ms": 0.845863,
+          "Rate": 14801.32141855904,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8394066500477493,
+      "rps": 57183.249617178444,
+      "app_cpu_s": 0.8300000000000001,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.831919588,
+          "P99ms": 0.858325,
+          "Rate": 14424.471034332708,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.831590091,
+          "P99ms": 0.858797,
+          "Rate": 14430.186374118302,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.830471082,
+          "P99ms": 0.860175,
+          "Rate": 14449.630167856947,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.832193738,
+          "P99ms": 0.863553,
+          "Rate": 14419.719173613874,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.6937188250012696,
+      "rps": 23064.09949300528,
+      "app_cpu_s": 0.6999999999999993,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.669004797,
+          "P99ms": 3.389731,
+          "Rate": 5979.030371586408,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.679617856,
+          "P99ms": 3.785158,
+          "Rate": 5885.660543916021,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.685453739,
+          "P99ms": 4.140305,
+          "Rate": 5835.550632250618,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.686681262,
+          "P99ms": 4.14777,
+          "Rate": 5825.118903564898,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7076842319220304,
+      "rps": 22608.95365231595,
+      "app_cpu_s": 0.6899999999999995,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.694333229,
+          "P99ms": 3.641133,
+          "Rate": 5760.922613139115,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.683670131,
+          "P99ms": 2.779756,
+          "Rate": 5850.7748380775765,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.693032768,
+          "P99ms": 3.499422,
+          "Rate": 5771.732859823447,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.690661813,
+          "P99ms": 3.135659,
+          "Rate": 5791.546491654665,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8011295823380351,
+      "rps": 59915.40077688267,
+      "app_cpu_s": 0.7799999999999994,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.794172855,
+          "P99ms": 0.867107,
+          "Rate": 15110.06064290626,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.789147845,
+          "P99ms": 0.864653,
+          "Rate": 15206.276081258258,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.793859729,
+          "P99ms": 0.873589,
+          "Rate": 15116.020578491896,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.791689126,
+          "P99ms": 0.872773,
+          "Rate": 15157.464724354444,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.7826016331091523,
+      "rps": 61333.886832440665,
+      "app_cpu_s": 0.7600000000000016,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.774554645,
+          "P99ms": 0.814,
+          "Rate": 15492.773915260685,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.773167356,
+          "P99ms": 0.792921,
+          "Rate": 15520.57249556201,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.774842697,
+          "P99ms": 0.793049,
+          "Rate": 15487.014392032142,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.771633084,
+          "P99ms": 0.773672,
+          "Rate": 15551.432732503212,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7015249230898917,
+      "rps": 22807.457687358314,
+      "app_cpu_s": 0.7099999999999991,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.686191565,
+          "P99ms": 3.746321,
+          "Rate": 5829.275969021857,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.693175143,
+          "P99ms": 3.054003,
+          "Rate": 5770.547372325495,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.689934499,
+          "P99ms": 2.868568,
+          "Rate": 5797.651814480435,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.694284098,
+          "P99ms": 3.011387,
+          "Rate": 5761.330284710049,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.6691278489306569,
+      "rps": 23911.72333593623,
+      "app_cpu_s": 0.6899999999999995,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.660560325,
+          "P99ms": 3.249171,
+          "Rate": 6055.465108353276,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.659549229,
+          "P99ms": 3.042492,
+          "Rate": 6064.748200926181,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.659496282,
+          "P99ms": 3.132783,
+          "Rate": 6065.235103175305,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.650203803,
+          "P99ms": 2.299847,
+          "Rate": 6151.917262778606,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.1074610142968595,
+      "rps": 21671.191753181392,
+      "app_cpu_s": 0.870000000000001,
+      "db_cpu_s": 2.75,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.090259755,
+          "P99ms": 4.447424,
+          "Rate": 5503.275684976559,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.089887404,
+          "P99ms": 4.432959,
+          "Rate": 5505.155833510303,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.094828573,
+          "P99ms": 4.621392,
+          "Rate": 5480.310021101358,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.089134172,
+          "P99ms": 4.467356,
+          "Rate": 5508.963132597404,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1430640388280153,
+      "rps": 20996.198974649946,
+      "app_cpu_s": 0.9199999999999999,
+      "db_cpu_s": 2.8399999999999963,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.130540981,
+          "P99ms": 3.549516,
+          "Rate": 5307.193724806691,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.134181578,
+          "P99ms": 3.582589,
+          "Rate": 5290.158221913916,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.123096823,
+          "P99ms": 2.548803,
+          "Rate": 5342.371091365824,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.12457292,
+          "P99ms": 2.768565,
+          "Rate": 5335.358777801621,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.721705986186862,
+      "rps": 22169.69279212453,
+      "app_cpu_s": 0.6900000000000013,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.712536954,
+          "P99ms": 3.922568,
+          "Rate": 5613.743929413099,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.711487302,
+          "P99ms": 3.505118,
+          "Rate": 5622.025844672067,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.711741269,
+          "P99ms": 4.150322,
+          "Rate": 5620.019765918618,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.713649481,
+          "P99ms": 4.076175,
+          "Rate": 5604.992515926737,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.6726389569230378,
+      "rps": 23786.906534809423,
+      "app_cpu_s": 0.6500000000000021,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.658280956,
+          "P99ms": 3.14448,
+          "Rate": 6076.432811159738,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.649796747,
+          "P99ms": 2.160466,
+          "Rate": 6155.771044510939,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.663628465,
+          "P99ms": 3.886385,
+          "Rate": 6027.468999540278,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.659501714,
+          "P99ms": 2.950474,
+          "Rate": 6065.185146736404,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.139606072101742,
+      "rps": 21059.908847043527,
+      "app_cpu_s": 0.9199999999999982,
+      "db_cpu_s": 2.780000000000001,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.125876723,
+          "P99ms": 4.526733,
+          "Rate": 5329.180253422825,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.127066182,
+          "P99ms": 4.752791,
+          "Rate": 5323.556057154415,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.126502723,
+          "P99ms": 4.655408,
+          "Rate": 5326.218816428019,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.129642457,
+          "P99ms": 4.729886,
+          "Rate": 5311.415096714977,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.1228540097363293,
+      "rps": 21374.105441931606,
+      "app_cpu_s": 0.9299999999999997,
+      "db_cpu_s": 2.8200000000000003,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.108944063,
+          "P99ms": 2.42415,
+          "Rate": 5410.552434690297,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.106398089,
+          "P99ms": 2.340047,
+          "Rate": 5423.002859145394,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.106460283,
+          "P99ms": 2.549328,
+          "Rate": 5422.698032804129,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.114339816,
+          "P99ms": 3.462522,
+          "Rate": 5384.353959044034,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.8342179502360523,
+      "rps": 57538.920118438844,
+      "app_cpu_s": 0.8300000000000018,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.826696984,
+          "P99ms": 0.871137,
+          "Rate": 14515.596684455788,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.82591771,
+          "P99ms": 0.847869,
+          "Rate": 14529.292512688704,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.822896057,
+          "P99ms": 0.861146,
+          "Rate": 14582.643698340142,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.821945631,
+          "P99ms": 0.845246,
+          "Rate": 14599.50579139948,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8282755217514932,
+      "rps": 57951.73072179887,
+      "app_cpu_s": 0.8200000000000003,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.820639244,
+          "P99ms": 0.890085,
+          "Rate": 14622.746947256644,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.818695049,
+          "P99ms": 0.857731,
+          "Rate": 14657.472296500964,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.817248663,
+          "P99ms": 0.860947,
+          "Rate": 14683.413437410543,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.819590465,
+          "P99ms": 0.876578,
+          "Rate": 14641.458768069002,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.2450960637070239,
+      "rps": 19275.621134440673,
+      "app_cpu_s": 0.9599999999999973,
+      "db_cpu_s": 2.8699999999999974,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.232241264,
+          "P99ms": 4.836219,
+          "Rate": 4869.176333637209,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.234075561,
+          "P99ms": 4.941708,
+          "Rate": 4861.938919800065,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.232413471,
+          "P99ms": 4.875411,
+          "Rate": 4868.495956256875,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.23448296,
+          "P99ms": 4.963906,
+          "Rate": 4860.334402671706,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1725223381072283,
+      "rps": 20468.693192440634,
+      "app_cpu_s": 0.8999999999999986,
+      "db_cpu_s": 2.8700000000000045,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.16081614,
+          "P99ms": 4.375084,
+          "Rate": 5168.777201874535,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.161491375,
+          "P99ms": 4.165998,
+          "Rate": 5165.772324396296,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.160312915,
+          "P99ms": 4.217229,
+          "Rate": 5171.018888469409,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.161538097,
+          "P99ms": 4.257692,
+          "Rate": 5165.564535073532,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8416922213509679,
+      "rps": 57027.97148696116,
+      "app_cpu_s": 0.8300000000000018,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.831052303,
+          "P99ms": 0.826081,
+          "Rate": 14439.524391763824,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.83363394,
+          "P99ms": 0.82861,
+          "Rate": 14394.807389919848,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.83045196,
+          "P99ms": 0.808869,
+          "Rate": 14449.96288527033,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.834357739,
+          "P99ms": 0.81072,
+          "Rate": 14382.320003865872,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.8507355633191764,
+      "rps": 56421.76261296309,
+      "app_cpu_s": 0.8399999999999999,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.843191432,
+          "P99ms": 0.896811,
+          "Rate": 14231.643663096425,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.843459421,
+          "P99ms": 0.898052,
+          "Rate": 14227.12189967939,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.840119217,
+          "P99ms": 0.894337,
+          "Rate": 14283.687073426388,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.838536361,
+          "P99ms": 0.889585,
+          "Rate": 14310.649553335232,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.725953008979559,
+      "rps": 22039.994052081296,
+      "app_cpu_s": 0.7199999999999989,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.710668815,
+          "P99ms": 1.990031,
+          "Rate": 5628.50080877687,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.718555883,
+          "P99ms": 2.134783,
+          "Rate": 5566.720828030574,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.718021871,
+          "P99ms": 2.128522,
+          "Rate": 5570.86094665771,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.717401337,
+          "P99ms": 1.95435,
+          "Rate": 5575.679600385244,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.6774548003450036,
+      "rps": 23617.811833131553,
+      "app_cpu_s": 0.6799999999999997,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.667528981,
+          "P99ms": 2.637757,
+          "Rate": 5992.249196443502,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.662016988,
+          "P99ms": 2.235137,
+          "Rate": 6042.141021311677,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.669819228,
+          "P99ms": 2.529342,
+          "Rate": 5971.760488189509,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.668084489,
+          "P99ms": 2.441165,
+          "Rate": 5987.266679379531,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.8050758140161633,
+      "rps": 59621.71408497475,
+      "app_cpu_s": 0.8000000000000007,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.78728555,
+          "P99ms": 0.868091,
+          "Rate": 15242.245967806724,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.791859594,
+          "P99ms": 0.881458,
+          "Rate": 15154.201692983464,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.791933199,
+          "P99ms": 0.875651,
+          "Rate": 15152.79320926663,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.791158177,
+          "P99ms": 0.903584,
+          "Rate": 15167.636951567523,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8196464823558927,
+      "rps": 58561.83248909287,
+      "app_cpu_s": 0.7899999999999991,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.809558937,
+          "P99ms": 0.841521,
+          "Rate": 14822.886205751318,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.808281101,
+          "P99ms": 0.845366,
+          "Rate": 14846.32015415637,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.799601648,
+          "P99ms": 0.838368,
+          "Rate": 15007.472821016498,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.811574892,
+          "P99ms": 0.849981,
+          "Rate": 14786.06610220268,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.7372393081896007,
+      "rps": 21702.586693715977,
+      "app_cpu_s": 0.7100000000000009,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.713829095,
+          "P99ms": 2.469486,
+          "Rate": 5603.582185172769,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.728338278,
+          "P99ms": 3.53272,
+          "Rate": 5491.9535617212205,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.728641643,
+          "P99ms": 3.549532,
+          "Rate": 5489.667024150581,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.724268537,
+          "P99ms": 3.245855,
+          "Rate": 5522.813425761169,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.6729005151428282,
+      "rps": 23777.660500978927,
+      "app_cpu_s": 0.6799999999999997,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.646289088,
+          "P99ms": 1.893488,
+          "Rate": 6189.180777256138,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.66102134,
+          "P99ms": 3.699312,
+          "Rate": 6051.241855520126,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.665679215,
+          "P99ms": 4.17043,
+          "Rate": 6008.900247846855,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.653775221,
+          "P99ms": 2.130484,
+          "Rate": 6118.310807010534,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1412819223478436,
+      "rps": 21028.984626889764,
+      "app_cpu_s": 0.8999999999999986,
+      "db_cpu_s": 2.8200000000000003,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.131706381,
+          "P99ms": 4.617729,
+          "Rate": 5301.728523168943,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.124547304,
+          "P99ms": 4.627869,
+          "Rate": 5335.480311640141,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.132148962,
+          "P99ms": 4.727565,
+          "Rate": 5299.655965236843,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.129211504,
+          "P99ms": 4.689366,
+          "Rate": 5313.442148566705,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.2272815043106675,
+      "rps": 19555.41570186066,
+      "app_cpu_s": 0.8999999999999986,
+      "db_cpu_s": 2.9099999999999966,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.217051963,
+          "P99ms": 4.535343,
+          "Rate": 4929.945624679955,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.216453393,
+          "P99ms": 4.520806,
+          "Rate": 4932.371461600255,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.217886746,
+          "P99ms": 4.479984,
+          "Rate": 4926.566464169403,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.216351479,
+          "P99ms": 4.481952,
+          "Rate": 4932.784728418125,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7802757578901947,
+      "rps": 20505.57106023999,
+      "app_cpu_s": 0.7600000000000016,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.773736926,
+          "P99ms": 4.698058,
+          "Rate": 5169.715785284881,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.765324075,
+          "P99ms": 3.966146,
+          "Rate": 5226.544062396051,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.769071088,
+          "P99ms": 4.01513,
+          "Rate": 5201.079669243788,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.769904882,
+          "P99ms": 4.208785,
+          "Rate": 5195.4469876968515,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.6765276808291674,
+      "rps": 23650.17789130231,
+      "app_cpu_s": 0.6600000000000001,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.664386425,
+          "P99ms": 2.151131,
+          "Rate": 6020.592609188245,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.667267049,
+          "P99ms": 2.351922,
+          "Rate": 5994.601420817349,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.66257084,
+          "P99ms": 2.368725,
+          "Rate": 6037.090313241072,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.668378383,
+          "P99ms": 2.61299,
+          "Rate": 5984.634006333506,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.1017927420325577,
+      "rps": 21782.68115628121,
+      "app_cpu_s": 0.8900000000000006,
+      "db_cpu_s": 2.770000000000003,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.089132994,
+          "P99ms": 2.780927,
+          "Rate": 5508.969091060333,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.088644349,
+          "P99ms": 3.302507,
+          "Rate": 5511.441827178401,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.089928952,
+          "P99ms": 3.435461,
+          "Rate": 5504.945977432849,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.086218276,
+          "P99ms": 2.711164,
+          "Rate": 5523.751655233611,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.163229072932154,
+      "rps": 20632.22159630446,
+      "app_cpu_s": 0.8900000000000006,
+      "db_cpu_s": 2.809999999999995,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.145218008,
+          "P99ms": 4.488219,
+          "Rate": 5239.177133162929,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.153049273,
+          "P99ms": 4.5627,
+          "Rate": 5203.593758304204,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.147571799,
+          "P99ms": 4.499401,
+          "Rate": 5228.431027346986,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.149443957,
+          "P99ms": 4.431778,
+          "Rate": 5219.915215057327,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8646312528289855,
+      "rps": 55514.99537282383,
+      "app_cpu_s": 0.8699999999999974,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.857155204,
+          "P99ms": 0.971458,
+          "Rate": 13999.798337571547,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.855075911,
+          "P99ms": 0.960043,
+          "Rate": 14033.84172753289,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.854771053,
+          "P99ms": 0.967478,
+          "Rate": 14038.846961280988,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.838299199,
+          "P99ms": 0.917914,
+          "Rate": 14314.698158264611,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.8154791952110827,
+      "rps": 58861.09698675445,
+      "app_cpu_s": 0.8000000000000007,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.809382983,
+          "P99ms": 0.919166,
+          "Rate": 14826.108593884288,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.80732906,
+          "P99ms": 0.896203,
+          "Rate": 14863.827644207431,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.804981954,
+          "P99ms": 0.899766,
+          "Rate": 14907.16647792082,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.804704795,
+          "P99ms": 0.888727,
+          "Rate": 14912.300851891903,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "case": "database",
+      "build": "candidate",
+      "ok": 24000,
+      "seconds": 1.1792850717902184,
+      "rps": 20351.313328817694,
+      "app_cpu_s": 0.8699999999999974,
+      "db_cpu_s": 2.799999999999997,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.141981167,
+          "P99ms": 4.673691,
+          "Rate": 5254.027100781426,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.134818752,
+          "P99ms": 4.678575,
+          "Rate": 5287.187922675427,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.142120058,
+          "P99ms": 4.744336,
+          "Rate": 5253.3881687594,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.141889368,
+          "P99ms": 4.748004,
+          "Rate": 5254.44948358605,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "case": "database",
+      "build": "baseline",
+      "ok": 24000,
+      "seconds": 1.0891053229570389,
+      "rps": 22036.436232666096,
+      "app_cpu_s": 0.8900000000000006,
+      "db_cpu_s": 2.75,
+      "clients": [
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.071708795,
+          "P99ms": 2.18348,
+          "Rate": 5598.535747763459,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.074803598,
+          "P99ms": 2.211322,
+          "Rate": 5582.415253507554,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.080066715,
+          "P99ms": 2.299524,
+          "Rate": 5555.212392597433,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 6000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 1.078071321,
+          "P99ms": 2.249861,
+          "Rate": 5565.494492919546,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "case": "small",
+      "build": "candidate",
+      "ok": 48000,
+      "seconds": 0.829357442446053,
+      "rps": 57876.13101828798,
+      "app_cpu_s": 0.8100000000000023,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.816216403,
+          "P99ms": 0.82984,
+          "Rate": 14701.98339054943,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.822771965,
+          "P99ms": 0.841197,
+          "Rate": 14584.843079819813,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.820955247,
+          "P99ms": 0.827851,
+          "Rate": 14617.118343358368,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.8226552,
+          "P99ms": 0.838345,
+          "Rate": 14586.913204949047,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "case": "small",
+      "build": "baseline",
+      "ok": 48000,
+      "seconds": 0.8142220531590283,
+      "rps": 58951.977306152585,
+      "app_cpu_s": 0.8100000000000023,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.805992574,
+          "P99ms": 0.888474,
+          "Rate": 14888.474642447512,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.801903237,
+          "P99ms": 0.877644,
+          "Rate": 14964.399002669195,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.802319657,
+          "P99ms": 0.88353,
+          "Rate": 14956.632179335973,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 12000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.804457897,
+          "P99ms": 0.882235,
+          "Rate": 14916.877620010484,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "case": "large",
+      "build": "candidate",
+      "ok": 16000,
+      "seconds": 0.6589863421395421,
+      "rps": 24279.714125868722,
+      "app_cpu_s": 0.6600000000000001,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.645791851,
+          "P99ms": 3.82886,
+          "Rate": 6193.946228658744,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.633686783,
+          "P99ms": 2.628206,
+          "Rate": 6312.26673383213,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.651035234,
+          "P99ms": 4.346833,
+          "Rate": 6144.060706858763,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.641685951,
+          "P99ms": 3.44287,
+          "Rate": 6233.578892862499,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "case": "large",
+      "build": "baseline",
+      "ok": 16000,
+      "seconds": 0.7021745331585407,
+      "rps": 22786.357585525584,
+      "app_cpu_s": 0.6799999999999997,
+      "db_cpu_s": 0.0,
+      "clients": [
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.691684222,
+          "P99ms": 2.156809,
+          "Rate": 5782.985750974669,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.692343741,
+          "P99ms": 2.105305,
+          "Rate": 5777.47694262755,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.694235863,
+          "P99ms": 2.243486,
+          "Rate": 5761.730577724418,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        },
+        {
+          "OK": 4000,
+          "Errors": 0,
+          "Timeouts": 0,
+          "Seconds": 0.695038663,
+          "P99ms": 2.165521,
+          "Rate": 5755.075527359548,
+          "RX": 0,
+          "TX": 0,
+          "FirstError": ""
+        }
+      ]
+    }
+  ]
+}

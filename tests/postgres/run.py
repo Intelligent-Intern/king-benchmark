@@ -98,92 +98,98 @@ def measure(a, out, env, server, db, port, fixture, count):
     }
 
 
+def start_database(stack, a, out):
+    data = out / "data"
+    bindir = a.pg_bin.resolve()
+    sock = stack.enter_context(tempfile.TemporaryDirectory(prefix="king-pg-"))
+    env = dict(
+        os.environ,
+        PGHOST=sock,
+        PGPORT="55437",
+        PGDATABASE="postgres",
+        PGUSER="bench_reader",
+        LC_ALL="C",
+    )
+    admin = dict(env, PGUSER=a.admin)
+    db = launch(
+        stack,
+        [
+            "taskset",
+            "-c",
+            a.database,
+            str(bindir / "postgres"),
+            "-D",
+            str(data),
+            "-k",
+            sock,
+            "-p",
+            "55437",
+            "-c",
+            "listen_addresses=",
+            "-c",
+            "unix_socket_permissions=0700",
+        ],
+        out / "postgres.log",
+        env,
+    )
+    for _ in range(100):
+        if db.poll() is not None:
+            raise RuntimeError((out / "postgres.log").read_text()[-2500:])
+        if (Path(sock) / ".s.PGSQL.55437").exists() and sp.run(
+            ["pg_isready", "-q"], env=admin, check=False
+        ).returncode == 0:
+            break
+        time.sleep(0.1)
+    run(
+        [
+            "psql",
+            "-X",
+            "-v",
+            "ON_ERROR_STOP=1",
+            "-v",
+            "encoder=" + str(out / "pg_chirper.so"),
+            "-f",
+            str(HERE / "setup.sql"),
+        ],
+        env=admin,
+        stdout=sp.DEVNULL,
+    )
+    run(
+        [
+            "openssl",
+            "req",
+            "-new",
+            "-x509",
+            "-nodes",
+            "-newkey",
+            "ec",
+            "-pkeyopt",
+            "ec_paramgen_curve:prime256v1",
+            "-days",
+            "1",
+            "-subj",
+            "/CN=localhost",
+            "-addext",
+            "subjectAltName=DNS:localhost",
+            "-keyout",
+            str(out / "key.pem"),
+            "-out",
+            str(out / "cert.pem"),
+        ],
+        stderr=sp.DEVNULL,
+    )
+    stack.callback((out / "key.pem").unlink, missing_ok=True)
+    return db, env
+
+
 def main(a):
     out = a.out.resolve()
     data = out / "data"
     if (out / "results.json").exists() or (data / "postmaster.pid").exists():
         raise ValueError("use a fresh benchmark output directory")
     king = Path(os.environ["KING_ROOT"]).resolve()
-    bindir = a.pg_bin.resolve()
     with ExitStack() as stack:
-        sock = stack.enter_context(tempfile.TemporaryDirectory(prefix="king-pg-"))
-        env = dict(
-            os.environ,
-            PGHOST=sock,
-            PGPORT="55437",
-            PGDATABASE="postgres",
-            PGUSER="bench_reader",
-            LC_ALL="C",
-        )
-        admin = dict(env, PGUSER=a.admin)
-        db = launch(
-            stack,
-            [
-                "taskset",
-                "-c",
-                a.database,
-                str(bindir / "postgres"),
-                "-D",
-                str(data),
-                "-k",
-                sock,
-                "-p",
-                "55437",
-                "-c",
-                "listen_addresses=",
-                "-c",
-                "unix_socket_permissions=0700",
-            ],
-            out / "postgres.log",
-            env,
-        )
-        for _ in range(100):
-            if db.poll() is not None:
-                raise RuntimeError((out / "postgres.log").read_text()[-2500:])
-            if (Path(sock) / ".s.PGSQL.55437").exists() and sp.run(
-                ["pg_isready", "-q"], env=admin, check=False
-            ).returncode == 0:
-                break
-            time.sleep(0.1)
-        run(
-            [
-                "psql",
-                "-X",
-                "-v",
-                "ON_ERROR_STOP=1",
-                "-v",
-                "encoder=" + str(out / "pg_chirper.so"),
-                "-f",
-                str(HERE / "setup.sql"),
-            ],
-            env=admin,
-            stdout=sp.DEVNULL,
-        )
-        run(
-            [
-                "openssl",
-                "req",
-                "-new",
-                "-x509",
-                "-nodes",
-                "-newkey",
-                "ec",
-                "-pkeyopt",
-                "ec_paramgen_curve:prime256v1",
-                "-days",
-                "1",
-                "-subj",
-                "/CN=localhost",
-                "-addext",
-                "subjectAltName=DNS:localhost",
-                "-keyout",
-                str(out / "key.pem"),
-                "-out",
-                str(out / "cert.pem"),
-            ],
-            stderr=sp.DEVNULL,
-        )
-        stack.callback((out / "key.pem").unlink, missing_ok=True)
+        db, env = start_database(stack, a, out)
         ini = out / "php.ini"
         pdo_ini = f'extension="{a.pdo.resolve()}"\nextension="{a.pgsql.resolve()}"\n'
         ini.write_text(

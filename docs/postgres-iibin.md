@@ -31,3 +31,5 @@ Each round issued 40,000 requests over four warm HTTP/3 connections with eight c
 The native paths share an encoder specialized to this schema. The PostgreSQL variant retrieves tuples within SPI and returns a single bytea through binary libpq. Both still copy data and use ordinary King worker IPC and encrypted QUIC. The numbers cover fully materialized bounded responses, rather than a production streaming or generic PostgreSQL binding. The two CPU budgets were measured in sequence on a running desktop. Large datasets, cold reads, WAN conditions and writes require their own measurements.
 
 [Reproduction](../tests/postgres/README.md) · [Raw samples](../tests/server-bench/results/2026-12-04-postgres.json) · [Earlier MySQL and Laravel Rust comparison](chirper-benchmark.md).
+
+[Follow-up paired worker IPC experiment](benchmark-de.md#was-spart-die-direkte-übergabe-der-worker-antwort) on the same host.

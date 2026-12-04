@@ -1,0 +1,84 @@
+{
+  "module_sha256": {
+    "separate_writes": "c3eb200734c9fb2c50e0426f3ffeacea04f471575634ceb4428fc12efeddd3fa",
+    "short_frame_single_write": "2d86238387b4e9d7484ef409099a92dbfc2c54d276a59795e9bb9ab28571e415"
+  },
+  "measurements": [
+    {
+      "mode": "separate_writes",
+      "php_memory_limit": "128M",
+      "peers": 1000,
+      "rounds": 20,
+      "verified_deliveries": 20000,
+      "rss_kib_before_send": 30604,
+      "open_fds_snapshot": 1007,
+      "send_ms": 16.967284,
+      "all_ack_ms": 81.667406
+    },
+    {
+      "mode": "separate_writes",
+      "php_memory_limit": "128M",
+      "peers": 5000,
+      "rounds": 20,
+      "verified_deliveries": 100000,
+      "rss_kib_before_send": 76376,
+      "open_fds_snapshot": 5007,
+      "send_ms": 339.728138,
+      "all_ack_ms": 458.664138,
+      "ack_report_ms_since_launch": 2268.953418,
+      "total_ms_with_shutdown": 156083.299108
+    },
+    {
+      "mode": "short_frame_single_write",
+      "php_memory_limit": "128M",
+      "peers": 1000,
+      "rounds": 20,
+      "verified_deliveries": 20000,
+      "rss_kib_before_send": 30504,
+      "open_fds_snapshot": 1007,
+      "send_ms": 17.581001,
+      "all_ack_ms": 74.752627,
+      "ack_report_ms_since_launch": 541.097033,
+      "total_ms_with_shutdown": 577.620242
+    },
+    {
+      "mode": "short_frame_single_write",
+      "php_memory_limit": "128M",
+      "peers": 5000,
+      "rounds": 20,
+      "verified_deliveries": 100000,
+      "rss_kib_before_send": 76204,
+      "open_fds_snapshot": 5007,
+      "send_ms": 215.534975,
+      "all_ack_ms": 351.919676,
+      "ack_report_ms_since_launch": 2060.883005,
+      "total_ms_with_shutdown": 2215.029957
+    },
+    {
+      "mode": "short_frame_single_write",
+      "php_memory_limit": "512M",
+      "peers": 10000,
+      "rounds": 20,
+      "verified_deliveries": 200000,
+      "rss_kib_before_send": 133508,
+      "open_fds_snapshot": 10007,
+      "send_ms": 687.070488,
+      "all_ack_ms": 836.348666,
+      "ack_report_ms_since_launch": 4277.105482,
+      "total_ms_with_shutdown": 4566.218897
+    },
+    {
+      "mode": "short_frame_single_write",
+      "php_memory_limit": "512M",
+      "peers": 20000,
+      "rounds": 20,
+      "verified_deliveries": 400000,
+      "rss_kib_before_send": 247904,
+      "open_fds_snapshot": 20007,
+      "send_ms": 1789.663379,
+      "all_ack_ms": 1995.711683,
+      "ack_report_ms_since_launch": 14535.359348999998,
+      "total_ms_with_shutdown": 15111.257382
+    }
+  ]
+}
