@@ -1,0 +1,7 @@
+{
+  "name": "king-benchmark/motorway",
+  "description": "Live motorway simulation with Laravel and King",
+  "type": "project",
+  "require": {"php": "^8.3", "laravel/framework": "^13.17"},
+  "autoload": {"psr-4": {"Motorway\\": "app/"}}
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=King ACME and redirect listener
+After=network.target
+[Service]
+User=nordkai
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+Environment=KING_LSQUIC_LIBRARY=/srv/nordkai/lib/liblsquic.so
+ExecStart=/usr/bin/php -d extension=/srv/nordkai/lib/king.so -d king.security_allow_config_override=1 /srv/nordkai/bin/acme.php
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+[Install]
+WantedBy=multi-user.target

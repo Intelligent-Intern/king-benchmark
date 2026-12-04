@@ -22,7 +22,7 @@ With the original plaintext HTTP/1.1 `wrk` profile (32 connections, connection c
 
 ## Live demo: motorway traffic control
 
-Watch vehicles respond to lane closures and queues on a shared simulation. King streams IIBIN updates to browser viewers over WebSocket. [Open the live motorway](https://benchmark.debugteam.de/) · [Watch the walkthrough on YouTube](https://youtu.be/E2VtDT7-oh8).
+Watch vehicles respond to lane closures and queues on a shared simulation. King streams IIBIN updates to browser viewers over WebSocket. [Demo source and setup](demo/motorway/README.md) · [Open the live motorway](https://benchmark.debugteam.de/) · [Watch the walkthrough on YouTube](https://youtu.be/E2VtDT7-oh8).
 
 [![Watch PHP used as a backend for traffic jam control](https://i.ytimg.com/vi/E2VtDT7-oh8/hqdefault.jpg)](https://youtu.be/E2VtDT7-oh8)
 

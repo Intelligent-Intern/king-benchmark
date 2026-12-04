@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+[ "$RENEWED_LINEAGE" = /etc/letsencrypt/live/benchmark.debugteam.de ] || exit 0
+install -d -m 0750 -g nordkai /etc/nordkai/tls
+for f in fullchain.pem privkey.pem; do
+ install -m 0640 -g nordkai "$RENEWED_LINEAGE/$f" "/etc/nordkai/tls/$f.new"
+ mv "/etc/nordkai/tls/$f.new" "/etc/nordkai/tls/$f"
+done
+if systemctl is-active --quiet king-traffic-web; then systemctl restart king-traffic-web; fi

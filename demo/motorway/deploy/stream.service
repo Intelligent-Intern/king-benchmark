@@ -1,0 +1,17 @@
+[Unit]
+Description=King traffic simulation and WebSocket publisher
+After=network.target
+[Service]
+User=nordkai
+WorkingDirectory=/srv/nordkai/app
+Environment=KING_LSQUIC_LIBRARY=/srv/nordkai/lib/liblsquic.so
+ExecStart=/usr/bin/php -d extension=/srv/nordkai/lib/king.so -d king.tcp_connect_timeout_ms=30 /srv/nordkai/app/stream.php
+Restart=on-failure
+RestartSec=2
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/nordkai/app/storage/app
+UMask=0077
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target
