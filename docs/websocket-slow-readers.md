@@ -33,7 +33,7 @@ Die Zählung verwendet `pg_stat_activity` mit einem eigenen `application_name` f
 
 ## Wiederholen
 
-Auf dem verwendeten Linux-Host sind unprivilegierte Netzwerk-Namespaces, `ip`, `sysctl`, `taskset`, PHP 8.4, Node 22 und ausreichend freie Dateideskriptoren vorhanden. Pfade und CPU-IDs an den Testrechner anpassen. Aus dem privaten Benchmark-Repository ausführen.
+Auf dem verwendeten Linux-Host sind unprivilegierte Netzwerk-Namespaces, `ip`, `sysctl`, `taskset`, PHP 8.4, Node 22 und ausreichend freie Dateideskriptoren vorhanden. Pfade und CPU-IDs an den Testrechner anpassen. Aus dem Benchmark-Repository ausführen.
 
 ```bash
 export KING_MODULE=/pfad/zur/festen/kopie/king.so

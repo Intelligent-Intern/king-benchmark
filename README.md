@@ -14,7 +14,7 @@ On 4 December 2026, the King development build served the Laravel Rust Chirper w
 | Binary database rows, IIBIN encoded in King | 7,356 req/s | 17,184 req/s |
 | IIBIN encoded in the Chirper PostgreSQL extension | **7,494 req/s** | **18,470 req/s** |
 
-Each cell is the median of six 40,000-request samples. All 1,440,000 responses matched the reference bytes for their URL, with zero timeouts. For database-side IIBIN, throughput ranged from 7,273 to 7,929 req/s on the shared CPU and from 17,149 to 19,814 req/s with separate CPUs. The PostgreSQL extension is a benchmark adapter for this schema.
+Each cell is the median of six 40,000-request samples. All 1,440,000 responses matched the reference bytes for their URL, with zero timeouts. For database-side IIBIN, throughput ranged from 7,273 to 7,929 req/s on the shared CPU and from 17,149 to 19,814 req/s with separate CPUs. The [PostgreSQL C extension](tests/postgres/pg_chirper.c) is a benchmark adapter for this schema. The [build instructions](tests/postgres/README.md#run) and [SQL registration](tests/postgres/setup.sql) are included.
 
 With the original plaintext HTTP/1.1 `wrk` profile (32 connections, connection close, three 12-second samples), King with PostgreSQL/IIBIN served **5,003 req/s** on one application CPU and separate database CPUs. All 181,202 timed responses passed validation. The earlier Laravel Rust run with MySQL/JSON reached **4,234 req/s** under the same connection policy. The database, queries and wire encoding differ between these stacks.
 
