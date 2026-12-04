@@ -203,8 +203,9 @@ func run() (result, error) {
 		return out, nil
 	}
 	var fixture struct {
-		Paths  []string
-		Bodies map[string]string
+		Paths        []string
+		Bodies       map[string]string
+		BinaryBodies map[string][]byte
 	}
 	if *workload != "" {
 		data, err := os.ReadFile(*workload)
@@ -218,7 +219,9 @@ func run() (result, error) {
 			return out, fmt.Errorf("workload requires fast mode and at least one path")
 		}
 		for _, path := range fixture.Paths {
-			_, exists := fixture.Bodies[path]
+			_, textExists := fixture.Bodies[path]
+			_, binaryExists := fixture.BinaryBodies[path]
+			exists := textExists != binaryExists
 			if !exists || len(path) == 0 || path[0] != '/' {
 				return out, fmt.Errorf("invalid workload path %q", path)
 			}
@@ -229,7 +232,9 @@ func run() (result, error) {
 		if path == "/large" {
 			want = large
 		}
-		if fixture.Bodies != nil {
+		if binary, ok := fixture.BinaryBodies[path]; ok {
+			want = binary
+		} else if fixture.Bodies != nil {
 			want = []byte(fixture.Bodies[path])
 		}
 		c, done := context.WithTimeout(context.Background(), 3*time.Second)

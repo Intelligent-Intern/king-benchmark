@@ -16,6 +16,6 @@ taskset -c 8 php8.4 -n -d "extension=$KING_ROOT/extension/modules/king.so" tests
 
 The test validates a decoded IIBIN page against the synthetic JSON fixture before measuring. Its CSV columns are format, round, bytes and microseconds per encoding. The December 4 baseline was 12,240 bytes for JSON and 6,444 for IIBIN.
 
-The planned PostgreSQL comparison uses the same content and load to compare binary libpq results encoded in King with IIBIN encoded by a PostgreSQL extension. Its performance remains unmeasured.
+The [PostgreSQL benchmark](tests/postgres/README.md) compares PDO/JSON, native binary libpq with IIBIN encoding in King, and a PostgreSQL C encoder on the same Chirper data. It measures both separate application and database CPU budgets and a shared single-core budget. [Measurements and limitations](docs/postgres-iibin.md).
 
 King-derived files retain their [upstream license](LICENSE.king).
