@@ -35,3 +35,5 @@ Diese Läufe verwenden einen Schreibvorgang für den Header und die Nutzdaten ku
 Ab 10.000 Clients wurde `KING_PHP_MEMORY_LIMIT=512M` verwendet. Bei 128 MiB scheiterte der dokumentierte 10.000er-Test beim Aufbauen der vollständigen Metadatenliste durch `getConnections()`. Der 20.000er-Lauf hatte beim Schnappschuss 20.007 offene Deskriptoren. Der Test bestimmt eine nachgewiesene gleichzeitige Clientzahl für dieses Profil. Ein Lastlimit für den produktiven Bucket-Watch-Adapter oder eine maximale Zuschauerzahl lässt sich daraus nicht ableiten.
 
 In einem gesonderten Smoke-Test importierte ein isolierter Headless-Chrome 148 das JavaScript-Modul, sendete die binäre Anmeldung und bestätigte alle 20 von King gesendeten IIBIN-Nachrichten. Die Lastmessung oben verwendete Node als Client. [Einzelmessungen und Modulprüfsummen](../server-bench/results/2026-12-04-ws.json).
+
+[20.000 WebSockets mit langsamen Lesern und Bucket-Watch-Replay](../../docs/websocket-slow-readers.md)

@@ -7,6 +7,7 @@ Local benchmarks for King's native web server, the Chirper database workload and
 | Measurement | Reproduction | Recorded results |
 | --- | --- | --- |
 | Concurrent IIBIN WebSocket subscribers on one server process | [WebSocket harness and measurements](tests/websocket/README.md) | [Fan-out samples](tests/server-bench/results/2026-12-04-ws.json) |
+| Slow-consumer latency and PostgreSQL cursor replay | [Load driver](tests/websocket/run-slow-readers.sh) | [20.000 WebSockets mit langsamen Lesern und Bucket-Watch-Replay](docs/websocket-slow-readers.md) |
 | HTTP/2 and HTTP/3, scheduling, classical and hybrid handshakes | [Transport harness](tests/server-bench/README.md) | [Single-core comparison](docs/server-performance.md) |
 | Chirper with MySQL and Laravel Rust | [Application harness](tests/server-bench/README.md#chirper-application-workload) | [Chirper comparison](docs/chirper-benchmark.md) |
 | Encoding a 50-post page as JSON or IIBIN | [Encoding script](tests/iibin/compare.php) | [Ten paired samples](tests/iibin/result.csv) |
