@@ -1,0 +1,65 @@
+[
+  {
+    "server": "king",
+    "path": "/api/v1/chirps",
+    "connection": "close",
+    "concurrency": 32,
+    "duration_s": 12.007441,
+    "workers": 1,
+    "valid": 61841,
+    "invalid": 0,
+    "connect_read_write_timeout": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rps": 5150.223099159929,
+    "p50_ms": 6.068,
+    "p95_ms": 8.136,
+    "p99_ms": 9.889,
+    "server_cpu_pct": 38.04422111669406
+  },
+  {
+    "server": "king",
+    "path": "/api/v1/chirps",
+    "connection": "close",
+    "concurrency": 32,
+    "duration_s": 12.008477,
+    "workers": 1,
+    "valid": 59275,
+    "invalid": 0,
+    "connect_read_write_timeout": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rps": 4936.096392573347,
+    "p50_ms": 6.222,
+    "p95_ms": 8.565,
+    "p99_ms": 10.864,
+    "server_cpu_pct": 39.28977125674894
+  },
+  {
+    "server": "king",
+    "path": "/api/v1/chirps",
+    "connection": "close",
+    "concurrency": 32,
+    "duration_s": 12.008927,
+    "workers": 1,
+    "valid": 60086,
+    "invalid": 0,
+    "connect_read_write_timeout": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rps": 5003.444520896829,
+    "p50_ms": 6.199,
+    "p95_ms": 8.335,
+    "p99_ms": 10.322,
+    "server_cpu_pct": 39.20487727377174
+  }
+]
